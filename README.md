@@ -1,7 +1,7 @@
 ## Setup
 
 1. Clone the repo
-   git clone https://github.com/YourUsername/vnrvjiet-helpdesk.git
+   git clone https://github.com/Sathwik-narla/vnrvjiet-helpdesk.git
 
 2. Install dependencies
    npm install
