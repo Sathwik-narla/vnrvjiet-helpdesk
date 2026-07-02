@@ -1,0 +1,122 @@
+/* ============================================================
+   FaqTab.css
+   ============================================================ */
+.faq-tab { display:flex; flex-direction:column; gap:30px; }
+
+.section { animation: fadeUp 0.3s ease; }
+.sec-title {
+  font-family: var(--font-head);
+  font-size:17px; font-weight:700;
+  color:var(--white); margin-bottom:6px;
+}
+.sec-sub { font-size:13px; color:var(--w60); margin-bottom:14px; }
+
+/* ── Stats Grid ── */
+.stats-grid {
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:10px;
+}
+.stat-card {
+  background: var(--gold-faint);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--r-md);
+  padding:16px; text-align:center;
+  transition: transform 0.2s;
+}
+.stat-card:hover { transform: translateY(-2px); }
+.stat-value { font-family:var(--font-head); font-size:21px; font-weight:800; color:var(--gold); }
+.stat-label { font-size:12px; font-weight:600; color:var(--white); margin-top:4px; }
+.stat-sub   { font-size:10px; color:var(--w60); margin-top:2px; }
+
+/* ── Fee Table ── */
+.table-wrapper { overflow-x:auto; border-radius:var(--r-md); }
+.fee-table {
+  width:100%; border-collapse:collapse;
+  font-size:13px;
+}
+.fee-table th {
+  background: rgba(255,215,0,0.12);
+  color: var(--gold);
+  padding:10px 14px; text-align:left;
+  font-size:12px; text-transform:uppercase; letter-spacing:0.5px;
+}
+.fee-table td {
+  padding:10px 14px;
+  border-bottom:1px solid var(--w10);
+  color:var(--w80);
+}
+.fee-table tr:hover td { background:var(--w05); }
+.fee-amt { color:var(--gold); font-weight:700; }
+.table-note {
+  font-size:12px; color:rgba(248,200,100,0.85);
+  margin-top:8px;
+}
+
+/* ── Category Filters ── */
+.cat-filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.cat-btn {
+  padding:5px 14px; border-radius:var(--r-full);
+  border:1px solid var(--w30);
+  background:var(--w05);
+  color:var(--w60); font-size:12px; font-weight:500;
+  transition:all 0.2s;
+}
+.cat-btn:hover, .cat-btn.active {
+  background:var(--gold-faint);
+  border-color:var(--gold-border);
+  color:var(--gold);
+}
+
+/* ── FAQ Grid ── */
+.faq-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.faq-card {
+  display:flex; align-items:center; gap:12px;
+  background:var(--w05); border:1px solid var(--w10);
+  border-radius:var(--r-md);
+  padding:14px 16px; text-align:left;
+  color:var(--white); transition:all 0.2s; width:100%;
+}
+.faq-card:hover { background:var(--gold-faint); border-color:var(--gold-border); }
+.faq-icon { font-size:22px; flex-shrink:0; }
+.faq-body { flex:1; display:flex; flex-direction:column; gap:4px; }
+.faq-q { font-size:13px; line-height:1.4; color:rgba(255,255,255,0.88); }
+.faq-badge {
+  font-size:10px; color:var(--gold);
+  background:var(--gold-faint); border:1px solid var(--gold-border);
+  border-radius:var(--r-full); padding:1px 8px; width:fit-content;
+}
+.faq-arrow { font-size:16px; color:var(--gold); flex-shrink:0; opacity:0; transition:opacity 0.2s; }
+.faq-card:hover .faq-arrow { opacity:1; }
+
+/* ── Contact Grid ── */
+.contact-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+.contact-card {
+  background:var(--w05); border:1px solid var(--w10);
+  border-radius:var(--r-md); padding:16px 18px;
+}
+.c-icon { font-size:20px; margin-bottom:6px; }
+.c-label { font-size:11px; color:var(--w60); font-weight:600; letter-spacing:0.5px; text-transform:uppercase; margin-bottom:4px; }
+.c-value { font-size:13px; color:var(--white); line-height:1.65; }
+.email-val { color:var(--gold); word-break:break-all; }
+.website-link { color:var(--gold); text-decoration:none; }
+.website-link:hover { text-decoration:underline; }
+
+/* ── Warning Box ── */
+.warning-box {
+  margin-top:16px;
+  background:rgba(248,200,100,0.08);
+  border:1px solid rgba(248,200,100,0.28);
+  border-radius:var(--r-md);
+  padding:14px 18px;
+  font-size:13px;
+  color:rgba(255,230,130,0.9);
+  line-height:1.6;
+}
+
+/* Responsive */
+@media(max-width:640px){
+  .stats-grid { grid-template-columns:repeat(2,1fr); }
+  .faq-grid   { grid-template-columns:1fr; }
+  .contact-grid { grid-template-columns:1fr; }
+}
