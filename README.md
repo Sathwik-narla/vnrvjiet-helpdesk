@@ -1,3 +1,19 @@
+## Setup
+
+1. Clone the repo
+   git clone https://github.com/YourUsername/vnrvjiet-helpdesk.git
+
+2. Install dependencies
+   npm install
+
+3. Create a .env file in the root folder and add:
+   REACT_APP_GROQ_KEY=your-groq-key-here
+   REACT_APP_TAVILY_KEY=your-tavily-key-here
+
+4. Start the app
+   npm start
+
+
 # VNRVJIET Digital Help Desk v2.0 🎓
 ### AI-Powered Assistant — Real Data from vnrvjiet.ac.in
 
